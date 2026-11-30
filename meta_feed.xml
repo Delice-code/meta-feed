@@ -2,6 +2,30 @@
 <listings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.facebook.com/ads/external/schema/home_listings.xsd">
   <listing>
     <image>
+      <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTY4MXw1OA/big_img/cde7b8b0-1966-11f1-920b-e1306226a632.webp</url>
+    </image>
+    <image>
+      <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTY4MXw1OA/big_img/a6ad2640-1966-11f1-8df6-61fb49ddb8b9.webp</url>
+    </image>
+    <image>
+      <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTY4MXw1OA/big_img/b6303fd0-1966-11f1-a580-a9971fc6e942.webp</url>
+    </image>
+    <home_listing_id>nibblegatan_2_7_gwp_stg</home_listing_id>
+    <availability>for_sale</availability>
+    <url>https://blokkfast.se/till-salu/nibblegatan-2-7-gwp-stg</url>
+    <name>Nibblegatan  2 &amp; 7</name>
+    <price>10000000 SEK</price>
+    <address format="simple">
+      <component name="addr1">Nibblegatan  2 &amp; 7</component>
+      <component name="city">Gnesta</component>
+      <component name="region">Gnesta</component>
+      <component name="postal_code"/>
+      <component name="country">Sweden</component>
+    </address>
+    <neighborhood>Gnesta</neighborhood>
+  </listing>
+  <listing>
+    <image>
       <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTM5N3w1OA/big_img/067b6650-3739-11f1-a580-a9971fc6e942.webp</url>
     </image>
     <image>
@@ -95,29 +119,5 @@
       <component name="country">Sweden</component>
     </address>
     <neighborhood>Täby</neighborhood>
-  </listing>
-  <listing>
-    <image>
-      <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTY3MXw1OA/big_img/78d37f40-3238-11f1-8df6-61fb49ddb8b9.webp</url>
-    </image>
-    <image>
-      <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTY3MXw1OA/big_img/7a3691b0-3238-11f1-a580-a9971fc6e942.webp</url>
-    </image>
-    <image>
-      <url>https://blokkfast.se/uploads_img/Objects/MDY3MHwwMDAwMDAwMTY3MXw1OA/big_img/67450550-3238-11f1-920b-e1306226a632.webp</url>
-    </image>
-    <home_listing_id>hantverksgatan_2_a_d_hamrevagen_10_a_d_gj9_6dg</home_listing_id>
-    <availability>for_sale</availability>
-    <url>https://blokkfast.se/till-salu/hantverksgatan-2-a-d-hamrevagen-10-a-d-gj9-6dg</url>
-    <name>Hantverksgatan 2 A‑D &amp; Hamrevägen 10 A‑D</name>
-    <price>8600000 SEK</price>
-    <address format="simple">
-      <component name="addr1">Hantverksgatan 2 A‑D &amp; Hamrevägen 10 A‑D</component>
-      <component name="city">Arboga</component>
-      <component name="region">Arboga</component>
-      <component name="postal_code"/>
-      <component name="country">Sweden</component>
-    </address>
-    <neighborhood>Arboga</neighborhood>
   </listing>
 </listings>
